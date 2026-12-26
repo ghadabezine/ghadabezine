@@ -33,6 +33,14 @@ Retrieval-augmented assistant for Tunisian personal status law, answering in Ara
 
 *Python, FastAPI, React, BM25, e5-large*
 
+### [Secure AI Chatbot](https://github.com/ghadabezine/secure-ai-chatbot) | LLM application security
+Company chatbot that answers from internal documents according to each user's clearance level.
+- Filters documents by clearance and blocks known prompt-injection and data-extraction patterns in English and French
+- Role-based access, audit log and attack simulator
+- **My contribution (team of two):** RAG pipeline, security layer, PostgreSQL persistence, evaluation and attack simulator
+
+*Python, FastAPI, ChromaDB, PostgreSQL, React*
+
 ### [Kounouz Al Najeh](https://github.com/ghadabezine/kounouz-al-najeh) | Full-stack learning platform
 Student mobile app and admin dashboard for courses, files, notes and quizzes.
 - Generates multiple-choice quizzes from uploaded course PDFs with GPT-4
