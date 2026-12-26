@@ -2,6 +2,8 @@
 
 I build AI systems and measure whether they work: LLM agents, retrieval (RAG) and deep learning. I study at MedTech in Tunisia.
 
+**🎯 Looking for an end-of-year internship in AI, data or cybersecurity.** [Message me on LinkedIn](https://www.linkedin.com/in/bezine-ghada/).
+
 ## Selected projects
 
 ### [BrakeGuard](https://github.com/ghadabezine/brakeguard): detecting attacks on car networks
