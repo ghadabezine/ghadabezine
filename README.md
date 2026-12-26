@@ -33,10 +33,18 @@ Retrieval-augmented assistant for Tunisian personal status law, answering in Ara
 
 *Python, FastAPI, React, BM25, e5-large*
 
+### [Kounouz Al Najeh](https://github.com/ghadabezine/kounouz-al-najeh) | Full-stack learning platform
+Student mobile app and admin dashboard for courses, files, notes and quizzes.
+- Generates multiple-choice quizzes from uploaded course PDFs with GPT-4
+- REST API with file storage in MongoDB GridFS
+- **My contribution (team project):** API and database, file uploads, AI quiz generation and chat, notes and streaks
+
+*Node.js, Express, MongoDB, React, React Native, Flask*
+
 ## Technical skills
 
 | Area | Tools |
 |---|---|
 | AI and machine learning | PyTorch, scikit-learn, RAG, LLM agents, LangSmith |
-| Backend and data | Python, FastAPI, PostgreSQL |
-| Frontend and deployment | React, Docker |
+| Backend and data | Python, FastAPI, Node.js, PostgreSQL, MongoDB |
+| Frontend and deployment | React, React Native, Docker |
